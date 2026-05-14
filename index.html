@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Tanishq Kashyap</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+
+    <link rel="stylesheet" href="css/aos.css">
+
+    <link rel="stylesheet" href="css/ionicons.min.css">
+    
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/style.css">
+
+
+
+<style>
+
+/*======================================
+//--//-->   ABOUT
+======================================*/
+
+.about-mf .box-shadow-full {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.about-mf .about-img {
+  margin-bottom: 2rem;
+}
+
+.about-mf .about-img img {
+  margin-left: 10px;
+}
+
+
+.skills-section {
+  padding-top: 5rem;
+}
+
+.skill-card {
+  min-height: 150px;
+  padding: 28px 24px;
+  border: 1px solid rgba(255, 189, 57, 0.18);
+  background: rgba(255, 255, 255, 0.03);
+  transition: border-color 0.3s ease, transform 0.3s ease, background 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(255, 189, 57, 0.75);
+  background: rgba(255, 189, 57, 0.08);
+}
+
+.skill-card .icon {
+  width: 52px;
+  height: 52px;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  background: #ffbd39;
+  color: #000;
+  font-size: 24px;
+}
+
+.skill-card h3 {
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: 12px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tags span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 7px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  color: #d6d6d6;
+  font-size: 13px;
+  line-height: 1.2;
+}
+
+.profile-card,
+.timeline-card,
+.contact-panel {
+  padding: 30px;
+  border: 1px solid rgba(255, 189, 57, 0.16);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.profile-card .card-icon {
+  width: 54px;
+  height: 54px;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  background: #ffbd39;
+  color: #000;
+  font-size: 24px;
+}
+
+.profile-card h3,
+.timeline-card h3 {
+  color: #fff;
+  font-size: 22px;
+}
+
+.profile-card .meta,
+.timeline-card .meta {
+  color: #ffbd39;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.profile-card ul,
+.timeline-card ul {
+  padding-left: 20px;
+  margin-bottom: 0;
+}
+
+.profile-card li,
+.timeline-card li {
+  margin-bottom: 10px;
+  color: #bfbfbf;
+}
+
+.timeline {
+  position: relative;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.timeline:before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 24px;
+  width: 2px;
+  background: rgba(255, 189, 57, 0.25);
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 72px;
+  margin-bottom: 30px;
+}
+
+.timeline-dot {
+  position: absolute;
+  top: 8px;
+  left: 12px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #ffbd39;
+  border: 6px solid #000;
+}
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.contact-links a {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #ffbd39;
+  color: #000;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.contact-links a:hover {
+  transform: translateY(-6px);
+  background: #fff;
+  color: #000;
+}
+
+.contact-form .form-control {
+  min-height: 52px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #101010 !important;
+  color: #fff !important;
+}
+
+.contact-form .form-control:focus {
+  border-color: #ffbd39;
+  box-shadow: none;
+  background: #141414 !important;
+  color: #fff !important;
+}
+
+.contact-form .form-control::placeholder {
+  color: #9f9f9f;
+}
+
+.contact-form textarea.form-control {
+  min-height: 150px;
+}
+
+.site-footer-minimal {
+  padding: 32px 0;
+  background: #000;
+  color: #888;
+}
+
+#ftco-navbar.ftco-navbar-light {
+  position: relative !important;
+  background: #000 !important;
+  z-index: 1000;
+}
+
+.owl-carousel.home-slider,
+.owl-carousel.home-slider .slider-item,
+.owl-carousel.home-slider .slider-item .slider-text,
+.hero .js-fullheight {
+  height: calc(100vh - 70px) !important;
+  min-height: 650px;
+}
+
+.floating-contact {
+  position: fixed;
+  top: 50%;
+  right: 22px;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transform: translateY(-50%);
+}
+
+.floating-contact a {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: #ffbd39;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.24);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.floating-contact a:hover {
+  transform: translateX(-5px);
+  background: #fff;
+  color: #000;
+}
+
+@media (max-width: 767.98px) {
+  .floating-contact {
+    right: 12px;
+    gap: 9px;
+  }
+
+  .floating-contact a {
+    width: 40px;
+    height: 40px;
+    font-size: 17px;
+  }
+
+  .owl-carousel.home-slider,
+  .owl-carousel.home-slider .slider-item,
+  .owl-carousel.home-slider .slider-item .slider-text,
+  .hero .js-fullheight {
+    height: calc(100vh - 58px) !important;
+    min-height: 600px;
+  }
+
+  .timeline-item {
+    padding-left: 54px;
+  }
+}
+
+
+/* Animation styles */
+#typing-animation {
+  position: relative;
+  font-size: 30px;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 3s steps(20, end) infinite;
+}
+
+#typing-animation:before {
+  content: "";
+  /* position: absolute; */
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background-color: #ccc;
+  animation: typing-cursor 0.5s ease-in-out infinite;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes typing-cursor {
+  from {
+    width: 5px;
+  }
+  to {
+    width: 0;
+  }
+}
+
+
+/* project image zoom effect */
+
+.zoom-effect {
+  overflow: hidden;
+  transition: transform 0.3s ease-out;
+}
+
+.zoom-effect:hover {
+  transform: scale(1.1);
+}
+
+
+</style>
+
+
+  </head>
+  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+	  
+	  
+    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
+	    <div class="container">
+	      <a class="navbar-brand" href="index.html">TK</a>
+	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+	        <span class="oi oi-menu"></span> Menu
+	      </button>
+
+	      <div class="collapse navbar-collapse" id="ftco-nav">
+	        <ul class="navbar-nav nav ml-auto">
+	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
+	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
+	          <li class="nav-item"><a href="#skills-section" class="nav-link"><span>Skills</span></a></li>
+	          <li class="nav-item"><a href="#education-section" class="nav-link"><span>Education</span></a></li>
+	          <li class="nav-item"><a href="#experience-section" class="nav-link"><span>Experience</span></a></li>
+	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
+	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
+	        </ul>
+	      </div>
+	    </div>
+	  </nav>
+	  <div class="floating-contact" aria-label="Quick contact links">
+		<a href="mailto:tanishqabraham09@gmail.com" aria-label="Email"><span class="icon-envelope"></span></a>
+		<a href="https://github.com/tanishqk4" aria-label="GitHub"><span class="icon-github"></span></a>
+		<a href="https://www.linkedin.com/in/tanishq-kashyap-" aria-label="LinkedIn"><span class="icon-linkedin"></span></a>
+	  </div>
+	  <section id="home-section" class="hero">
+		  <div class="home-slider  owl-carousel">
+	       <div class="slider-item ">
+	      	<div class="overlay"></div>
+	         <div class="container">
+	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
+	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/bg_1.png);">
+	          	 <div class="overlay"></div>
+	          	</div>
+		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
+		          	<div class="text">
+		          		<span class="subheading">Namaste!</span>
+			            <h1 class="mb-4 mt-3">I'm <span>Tanishq Kashyap</span></h1>
+
+						<!-- Element to contain animated typing -->
+						<span id="typing-animation"></span>
+
+						<script>
+
+						// Initialize the typing animation
+						const typingAnimationElement = document.getElementById('typing-animation');
+
+						// Create an array of typing text
+						const typingTexts = [
+						// 'Python Developer  ',
+						// 'Data Analyst  ',
+						// 'Backend Developer   ',
+            'Still Learnig...  ',
+						'Still Growing...  ',
+						'Always Building...   ',
+						];
+
+						// Create a function to display the typing animation for a given text
+						function playTypingAnimation(text) {
+						// Loop through each character and add it to the element
+						for (let i = 0; i < text.length; i++) {
+							setTimeout(() => {
+							typingAnimationElement.textContent += text[i];
+							}, i * 200); // Increase the delay to slow down the typing animation
+						}
+
+						// Once the animation is complete, reset the text and start over
+						setTimeout(() => {
+							typingAnimationElement.textContent = '';
+							playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
+						}, text.length * 200);
+						}
+
+						// Start the typing animation loop
+						playTypingAnimation(typingTexts[0]);
+
+						</script>
+
+						<br>
+						<br>
+			            <h2>A Curious Mind</h2>
+						<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
+						<!-- <br> -->
+			            <p><a href="#contact-section" class="btn btn-primary py-3 px-4">Contact Me</a> 
+							<a href="resume_tanishq.pdf" download class="btn btn-white btn-outline-white py-3 px-4">Resume</a></p>
+		            </div>
+		          </div>
+	        	</div>
+	        </div>
+	      </div>
+		</div>
+    </section>
+
+
+
+    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
+    	<div class="container">
+			<div class="row d-flex align-items-center">
+				<div class="col-md-6 col-lg-5 d-flex">
+					<div class="about-img ftco-animate">
+						<img src="images/about-me.png" class="img-fluid rounded b-shadow-a" alt="Tanishq Kashyap">
+					</div>
+				</div>
+				
+				<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
+					<div class="row justify-content-start pb-3">
+						<div class="col-md-12 heading-section ftco-animate">
+							<h1 class="big">About</h1>
+							<h2 class="mb-4">About Me</h2>
+							<p>I am Tanishq Kashyap, a Computer Science and Data Analytics student at IIT Patna with a strong foundation in Python, data structures, databases, machine learning, and backend development. I enjoy building practical digital products, working with data, and creating secure, useful software experiences.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+    </section>
+
+
+    <section class="ftco-section skills-section" id="skills-section">
+      <div class="container">
+        <div class="row justify-content-center mb-5 pb-3">
+          <div class="col-md-7 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Skills</h1>
+            <h2 class="mb-4">Skills</h2>
+          </div>
+        </div>
+
+        <div class="row d-flex">
+          <div class="col-md-6 col-lg-4 d-flex ftco-animate">
+            <div class="skill-card w-100">
+              <div class="icon d-flex align-items-center justify-content-center"><span class="icon-code"></span></div>
+              <h3>Frontend Development</h3>
+              <div class="skill-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Responsive UI</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 d-flex ftco-animate">
+            <div class="skill-card w-100">
+              <div class="icon d-flex align-items-center justify-content-center"><span class="icon-terminal"></span></div>
+              <h3>Programming</h3>
+              <div class="skill-tags">
+                <span>Python</span>
+                <span>SQL</span>
+                <span>Django</span>
+                <span>Git</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4 d-flex ftco-animate">
+            <div class="skill-card w-100">
+              <div class="icon d-flex align-items-center justify-content-center"><span class="icon-database"></span></div>
+              <h3>Data &amp; Tools</h3>
+              <div class="skill-tags">
+                <span>Pandas</span>
+                <span>NumPy</span>
+                <span>Matplotlib</span>
+                <span>MS Excel</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ftco-section" id="education-section">
+      <div class="container">
+        <div class="row justify-content-center mb-5 pb-3">
+          <div class="col-md-8 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Education</h1>
+            <h2 class="mb-4">Education</h2>
+          </div>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-md-10 ftco-animate">
+            <div class="profile-card">
+              <div class="card-icon d-flex align-items-center justify-content-center"><span class="icon-graduation-cap"></span></div>
+              <h3>Indian Institute of Technology Patna</h3>
+              <p class="meta">B.Sc in Computer Science and Data Analytics | CGPA: 8.4 | July 2023 - June 2026</p>
+              <p>Patna, India</p>
+              <ul>
+                <li>Relevant coursework includes Programming in Python, Data Structures and Algorithms, Discrete Mathematics, Statistics and Probability, Database, Computer Networks, Operating System, and Machine Learning.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ftco-section" id="experience-section">
+      <div class="container">
+        <div class="row justify-content-center mb-5 pb-3">
+          <div class="col-md-8 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Experience</h1>
+            <h2 class="mb-4">Experience</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item ftco-animate">
+            <span class="timeline-dot"></span>
+            <div class="timeline-card">
+              <p class="meta">Dec 2025 - Jan 2026</p>
+              <h3>Python Developer Intern</h3>
+              <p>Infosys Springboard | Remote</p>
+              <ul>
+                <li>Designed and implemented secure RESTful APIs using Django REST Framework for vessels, ports, voyages, and event data in a maritime tracking platform.</li>
+                <li>Implemented JWT-based authentication and role-based access control for Admin, Operator, and Analyst users with djangorestframework-simplejwt.</li>
+                <li>Integrated external maritime APIs, including AIS and MarineTraffic, to fetch and process real-time vessel data.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item ftco-animate">
+            <span class="timeline-dot"></span>
+            <div class="timeline-card">
+              <p class="meta">Oct 2025 - Dec 2025</p>
+              <h3>Data Science Research Intern</h3>
+              <p>Department of Computer Science, IIT Patna | Remote</p>
+              <ul>
+                <li>Designed and curated large-scale datasets, improving data processing efficiency by 20 percent.</li>
+                <li>Performed extensive web scraping and extracted more than 25,000 data points to improve analytical insights.</li>
+                <li>Applied advanced data analysis techniques to uncover trends and improve predictive accuracy by 25 percent.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+
+    <section class="ftco-section" id="project-section">
+      <div class="container">
+        <div class="row justify-content-center mb-5 pb-5">
+          <div class="col-md-8 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Projects</h1>
+            <h2 class="mb-4">Projects</h2>
+            <p>A highlighted project from my resume.</p>
+          </div>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-md-8 d-flex ftco-animate">
+          	<div class="blog-entry justify-content-end w-100">
+              <a href="https://github.com/tkashyap4/E-management_in_voting_areas" class="block-20 zoom-effect" style="background-image: url('images/proj_1.jpg');"></a>
+              <div class="text mt-3 float-right d-block">
+                <h3 class="heading"><a href="https://github.com/tkashyap4/E-management_in_voting_areas">E-Voting System</a></h3>
+                <p>Built the frontend interface of an online E-Voting System using HTML, CSS, and JavaScript, enabling user registration, login, voting, and result viewing.</p>
+                <p>Developed responsive and accessible UI components and collaborated with backend endpoints for authentication, vote submission, and result retrieval.</p>
+                <div class="skill-tags">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                  <span>MySQL</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+	  </div>
+    </section>
+
+    <section class="ftco-section contact-section" id="contact-section">
+      <div class="container">
+      	<div class="row justify-content-center mb-5 pb-3">
+          <div class="col-md-8 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Contact</h1>
+            <h2 class="mb-4">Contact Me</h2>
+            <p>Reach out for projects, collaboration, or opportunities.</p>
+          </div>
+        </div>
+
+        <div class="row justify-content-center mb-5">
+          <div class="col-md-8 ftco-animate">
+            <div class="contact-links">
+              <a href="mailto:tanishqabraham09@gmail.com" aria-label="Email"><span class="icon-envelope"></span></a>
+              <a href="https://github.com/tanishqk4" aria-label="GitHub"><span class="icon-github"></span></a>
+              <a href="https://www.linkedin.com/in/tanishq-kashyap-" aria-label="LinkedIn"><span class="icon-linkedin"></span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-md-8 ftco-animate">
+            <div class="contact-panel">
+              <form class="contact-form" action="mailto:tanishqabraham09@gmail.com" method="post" enctype="text/plain">
+                <div class="form-group">
+                  <input type="text" class="form-control" name="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                  <input type="email" class="form-control" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                  <input type="text" class="form-control" name="subject" placeholder="Subject" required>
+                </div>
+                <div class="form-group">
+                  <textarea class="form-control" name="message" placeholder="Message" required></textarea>
+                </div>
+                <div class="form-group mb-0 text-center">
+                  <button type="submit" class="btn btn-primary py-3 px-5"><span class="icon-send mr-2"></span>Send Message</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer-minimal">
+		<div class="container">
+		  <div class="row">
+			<div class="col-md-12 text-center">
+			  <p class="mb-0">Copyright &copy;<script>document.write(new Date().getFullYear());</script> Tanishq Kashyap. All rights reserved.</p>
+			</div>
+		  </div>
+		</div>
+	  </footer>
+
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  
+  <script src="js/main.js"></script>
+    
+  </body>
+</html>
